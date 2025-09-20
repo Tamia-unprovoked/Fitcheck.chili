@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fitcheck by Lindani</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f1e9;
+      color: #3b2f2f;
+    }
+    header {
+      background-color: #6b4f4f;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .cover {
+      height: 100vh;
+      background: url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
+    .cover h1 {
+      font-size: 3rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+    .card {
+      background: #fffaf3;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      height: 180px;
+      object-fit: cover;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    form input, form textarea, form button {
+      margin: 10px 0;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+    form button {
+      background-color: #6b4f4f;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    form button:hover {
+      background-color: #3b2f2f;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#cover">Home</a>
+      <a href="#workouts">Workout Plans</a>
+      <a href="#meals">Meal Plans</a>
+      <a href="#about">About Me</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="cover" class="cover">
+    <div>
+      <h1>Fitcheck by Lindani</h1>
+      <p>Your journey to a stronger, healthier you starts here.</p>
+    </div>
+  </section>
+
+  <section id="workouts">
+    <h2>Workout Plans</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1519505645104-c7be90e0d630" alt="Lose Weight">
+        <h3>Lose Weight</h3>
+        <p>Burn fat with cardio-focused routines, HIIT, and strength training.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438" alt="Build Muscle">
+        <h3>Build Muscle</h3>
+        <p>Progressive strength workouts to build lean mass and power.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77" alt="Maintain Body">
+        <h3>Maintain Body</h3>
+        <p>Balanced workouts to stay toned, fit, and energized daily.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="meals">
+    <h2>Meal Plans</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836" alt="Healthy Bowl">
+        <h3>Weight Loss</h3>
+        <p>Low-carb, nutrient-dense meals designed for calorie control.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1670398564097-0762e1b30b3a" alt="Protein Plate">
+        <h3>Muscle Gain</h3>
+        <p>High-protein meals to fuel recovery and muscle growth.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d" alt="Balanced Meals">
+        <h3>Maintenance</h3>
+        <p>Balanced nutrition to keep your body healthy and energized.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hi, I’m Lindani Chili – a Digital Creator, Personal Trainer, and Bodybuilder with a passion for fitness, <br> 
+        discipline, and transformation. My journey started with a simple love for training, which quickly grew into <br>
+        a lifestyle and career dedicated to inspiring and guiding others to become the strongest version of themselves. <br>
+        I’ve been fortunate to compete on some of the biggest bodybuilding stages in South Africa, earning:<br>
+
+        <li>6th place – Arnold Classic Africa (2019)</li><br>
+        <li>4th place – IFBB South African Nationals (2019)</li><br>
+        <li>3rd place – Gauteng IFBB Provincials (2019)</li><br>
+        <li>3rd place – Summer Bodies (2018)</li><br>
+
+        Through years of training and competition, I’ve learned that fitness is more than just lifting weights, <br>
+        it’s about consistency, mindset, and balance. Whether your goal is to lose weight, build muscle, or maintain <br>
+        a healthy body, I’m here to guide you with proven workout programs, personalized meal plans, and motivation <br>
+        to keep you on track. <br>
+
+        As a digital creator, I also share content that blends lifestyle and fitness, making it easier for you to apply <br>
+        these principles in your everyday life. My mission is simple: to help you achieve your goals while building <br>
+        confidence, discipline, and strength. <br>
+        Let’s transform your body and mindset together – one workout at a time.</p>
+  </section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contact-form">
+    <input type="text" name="user_name" placeholder="Your Name" required>
+    <input type="email" name="user_email" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("b1WG_LLX0YGSieL0r"); 
+  })();
+
+  document.getElementById('contact-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    emailjs.sendForm('service_p3qjk6f', 'template_r36k35h', this)
+      .then(function() {
+        alert('Message sent!');
+      }, function(error) {
+        alert('Failed to send message. Please try again.');
+      });
+  });
+</script>
+  </section>
+</body>
+</html>
